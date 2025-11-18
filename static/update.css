@@ -1,0 +1,63 @@
+Update Student Page
+
+.update-container {
+    max-width: 500px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.update-container h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.update-container img {
+    display: block;
+    margin: 0 auto 20px auto;
+    border-radius: 10px;
+    width: 150px;
+    height: auto;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.update-container input,
+.update-container select,
+.update-container textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.update-btn {
+    width: 100%;
+    background: #007bff;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.update-btn:hover {
+    background: #0056b3;
+}
+
+.update-back-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+.update-back-link:hover {
+    color: #007bff;
+}

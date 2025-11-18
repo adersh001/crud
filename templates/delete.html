@@ -1,0 +1,15 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'delete.css' %}">
+
+<div class="delete-container">
+
+<h2>Are you sure you want to delete {{ student.name }}?</h2>
+
+<form method="POST">
+  {% csrf_token %}
+  <button type="submit" class="delete-btn">Yes, Delete</button>
+</form>
+
+<a href="{% url 'home' %}" class="cancel-link">Cancel</a>
+
+</div>

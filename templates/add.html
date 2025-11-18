@@ -1,0 +1,17 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'add.css' %}">
+
+<div class="add-container">
+
+<h2>Add Student</h2>
+
+<form method="POST" enctype="multipart/form-data">
+  {% csrf_token %}
+  {{ form.as_p }}
+
+  <button type="submit" class="add-submit-btn">Save</button>
+</form>
+
+<a href="{% url 'home' %}" class="add-back-link">← Back to Home</a>
+
+</div>

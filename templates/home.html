@@ -1,0 +1,28 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'style.css' %}">
+
+<div class="container">
+
+<h2>Student List</h2>
+
+<a href="{% url 'add_student' %}" class="add-btn">+ Add New Student</a>
+<br><br>
+
+{% for s in students %}
+  <div class="student-card">
+
+    {% if s.photo %}
+      <img src="{{ s.photo.url }}" width="120">
+    {% endif %}
+
+    <h3>{{ s.name }} ({{ s.age }} years)</h3>
+
+    <div class="action-buttons">
+      <a href="{% url 'update_student' s.id %}" class="edit-btn">Edit</a>
+      <a href="{% url 'delete_student' s.id %}" class="delete-btn">Delete</a>
+    </div>
+
+  </div>
+{% endfor %}
+
+</div>

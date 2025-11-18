@@ -1,0 +1,21 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'update.css' %}">
+
+<div class="update-container">
+
+<h2>Update Student</h2>
+
+{% if student.photo %}
+  <img src="{{ student.photo.url }}" alt="Student Photo">
+{% endif %}
+
+<form method="POST" enctype="multipart/form-data">
+  {% csrf_token %}
+  {{ form.as_p }}
+
+  <button type="submit" class="update-btn">Update</button>
+</form>
+
+<a href="{% url 'home' %}" class="update-back-link">← Back to Home</a>
+
+</div>
